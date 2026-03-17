@@ -1,0 +1,15 @@
+pycache/
+*.py[cod]
+*$py.class
+
+.venv/
+venv/
+env/
+ENV/
+
+model/*.pkl
+
+.streamlit/
+
+*.tmp
+*.temp
